@@ -1,1 +1,1 @@
-© 2016 Kamonyo Mugabo
+![footer](https://github.com/oynomak/Tutorials/blob/oynomak-dev/images/Oynomak-logo.png) © 2016 Kamonyo Mugabo
