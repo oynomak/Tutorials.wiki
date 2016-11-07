@@ -29,7 +29,6 @@ This is the place where goes everything about this **Tutorial Repo**
     public class AlertBox{
 
         public static void display(String title, String message){
-            
             Stage window = new Stage();
 	    window.initModality(Modality.APPLICATION_MODAL);
 	    window.setTitle(title);
