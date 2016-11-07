@@ -1,4 +1,4 @@
-![Tutorials](/home/kamonyo/Pictures/Logos)
+![Tutorials](https://github.com/oynomak/Tutorials/blob/oynomak-dev/images/Wiki-logo.png)
 # Welcome to the Tutorials wiki!
 
 This is the place where goes everything about this **Tutorial Repo**
