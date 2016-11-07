@@ -4,7 +4,7 @@ This is the place where goes everything about this **Tutorial Repo**
 
 **Main pages:**
  1. [Getting started](https://github.com/oynomak/Tutorials/wiki/Getting-started)
- 1. [Details](https://github.com/oynomak/Tutorials/wiki/Introduction)
+ 1. [Details](https://github.com/oynomak/Tutorials/wiki/Details)
 
 ### Do you want to contribute?
 ....
