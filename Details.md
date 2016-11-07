@@ -1,2 +1,2 @@
 ## Start by cloning this project
-<https://github.com/oynomak/Tutorials.git>
+`git clone https://github.com/oynomak/Tutorials.git`
