@@ -5,3 +5,8 @@ This is the place where goes everything about this **Tutorial Repo**
 **Main pages:**
  1. [Introduction](https://github.com/oynomak/Tutorials/wiki/Introduction)
  1. [Details](https://github.com/oynomak/Tutorials/wiki/Introduction)
+
+### Do you want to contribute?
+....
+### Some rules and recommendations
+...
