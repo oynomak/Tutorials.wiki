@@ -4,3 +4,4 @@
  `git clone https://github.com/oynomak/Tutorials.wiki.git`
 1. Go to the Project tracking:
  (https://github.com/oynomak/Tutorials/projects)
+1. Make sure you follow standards: (https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
